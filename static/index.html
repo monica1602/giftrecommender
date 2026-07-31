@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎁 Presente Perfeito - Recomendador de Presentes Infantis</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🎁 Presente Perfeito</h1>
+                <p class="subtitle">Encontre o presente ideal para crianças e adolescentes!</p>
+            </div>
+        </header>
+
+        <!-- Formulário de Filtros -->
+        <section class="filters-section">
+            <h2>📋 Conte-nos sobre a criança</h2>
+            <form id="filter-form" class="filters-grid">
+                <div class="filter-group">
+                    <label for="age">🎂 Idade</label>
+                    <input type="number" id="age" name="age" min="0" max="18" placeholder="0 a 18 anos" required>
+                    <span class="helper-text">De 0 a 18 anos</span>
+                </div>
+
+                <div class="filter-group">
+                    <label for="gender">👤 Sexo</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Selecione...</option>
+                        <option value="masculino">Masculino</option>
+                        <option value="feminino">Feminino</option>
+                        <option value="unissex">Tanto faz</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="price_max">💰 Preço Máximo</label>
+                    <input type="number" id="price_max" name="price_max" min="10" max="5000" placeholder="Ex: 200" required>
+                    <span class="helper-text">Valor em R$</span>
+                </div>
+
+                <div class="filter-group">
+                    <label for="style">🎨 Estilo</label>
+                    <select id="style" name="style" required>
+                        <option value="">Selecione...</option>
+                        <option value="todos">Todos os estilos</option>
+                        <option value="educativo">📚 Educativo</option>
+                        <option value="criativo">🎨 Criativo</option>
+                        <option value="esportivo">⚽ Esportivo</option>
+                        <option value="tecnológico">💻 Tecnológico</option>
+                    </select>
+                </div>
+
+                <div class="filter-actions">
+                    <button type="submit" class="btn-search" id="btn-search">
+                        🔍 Buscar Presentes
+                    </button>
+                    <button type="button" class="btn-clear" id="btn-clear">
+                        🗑️ Limpar
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Loading -->
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Buscando os melhores presentes...</p>
+        </div>
+
+        <!-- Resultados -->
+        <section id="results-section" class="results-section hidden">
+            <div class="results-header">
+                <h2>🎉 Presentes Recomendados</h2>
+                <span id="results-count" class="results-count"></span>
+            </div>
+            <div id="results-grid" class="results-grid">
+                <!-- Cards serão inseridos via JavaScript -->
+            </div>
+        </section>
+
+        <!-- Mensagem vazia -->
+        <div id="empty-state" class="empty-state hidden">
+            <div class="empty-icon">😔</div>
+            <h3>Nenhum presente encontrado</h3>
+            <p>Tente ajustar os filtros para encontrar mais opções!</p>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Feito com ❤️ para encontrar o presente perfeito</p>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
