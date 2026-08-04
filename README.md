@@ -4,7 +4,7 @@ Encontre o presente ideal para crianças e adolescentes de 0 a 18 anos!
 
 ## 🌐 Acesse o Site
 
-🔗 **[https://giftrecommender.onrender.com](https://giftrecommender.onrender.com)**
+🔗https://giftrecommender-w8yi.onrender.com/
 
 ## 📋 Sobre o Projeto
 
